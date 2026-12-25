@@ -596,6 +596,7 @@
     <None Remove="logos\四海钓鱼.png" />
     <None Remove="logos\国学.png" />
     <None Remove="logos\增城电视台.png" />
+    <None Remove="logos\多彩文体.png" />
     <None Remove="logos\大湾区卫视.png" />
     <None Remove="logos\大爱一台.png" />
     <None Remove="logos\大爱电视.png" />
@@ -1543,6 +1544,7 @@
     <Resource Include="logos\四海钓鱼.png" />
     <Resource Include="logos\国学.png" />
     <Resource Include="logos\增城电视台.png" />
+    <Resource Include="logos\多彩文体.png" />
     <Resource Include="logos\大湾区卫视.png" />
     <Resource Include="logos\大爱一台.png" />
     <Resource Include="logos\大爱电视.png" />

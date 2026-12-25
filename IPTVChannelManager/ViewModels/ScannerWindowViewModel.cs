@@ -367,13 +367,14 @@ namespace IPTVChannelManager.ViewModels
                 if (token.IsCancellationRequested) return;
 
                 string url = BuildScanUrl(ip, port);
+                string channelUrl = $"{ip}:{port}";
                 AddLog($"[{DateTime.Now:HH:mm:ss}] Probing  {url}");
 
                 bool hasMedia = await ProbeWithVlcAsync(url, TimeoutSeconds * 1000, token);
                 if (hasMedia)
                 {
                     AddLog($"[{DateTime.Now:HH:mm:ss}] \u2713 Media decoded  {url}", ScanLogLevel.Found);
-                    ReportChannel(url, url, string.Empty);
+                    ReportChannel(url, channelUrl, string.Empty);
                 }
                 else
                 {
